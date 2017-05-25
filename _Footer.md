@@ -1,0 +1,1 @@
+The contents of this page were adapted from a similar page for the HMMER project (https://github.com/EddyRivasLab/hmmer/wiki/Git-workflow) written by Sean Eddy. They are reused here with modifications with permission.
